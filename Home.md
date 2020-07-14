@@ -1,0 +1,3 @@
+Welcome to the web-components wiki!  Web components have been around for a very long time ([almost 10 years!](https://en.wikipedia.org/wiki/Web_Components#:~:text=Web%20Components%20were%20introduced%20by,released%20by%20Google%20in%202013.)) and are beginning to gain more traction thanks to tools like [lit-html](https://lit-html.polymer-project.org/) and [lit-element](https://lit-element.polymer-project.org/).
+
+This project will provide custom web components with support for branding & theming, A11y support by default, and other utility functions such as making data requests and interacting with local storage.
