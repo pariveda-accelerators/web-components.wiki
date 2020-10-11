@@ -39,6 +39,6 @@
 * Build a "mask" component for applying shapes to content (see [Transforming Material](https://material.io/design/environment/surfaces.html#properties) section for visual)
 * Build a layered UI using named slots and z-index to position top-level slots for specific application layers
 ** Possible layers include: **content**, **navigation**, **drawer**, **modal**, **alert**
-** Note - this does not restrict a lower layer component from _**appearing**_ as if it is at the same elevation as a higher layer component (via styles such as `box-shadow`), it means higher layer compoennts will _**render**_ above lower layer components, potentially blocking the content on lower layers
+** Note - this does not restrict a lower layer component from _**appearing**_ as if it is at the same elevation as a higher layer component (via styles such as `box-shadow`), it means higher layer components will _**render**_ above lower layer components, potentially blocking the content on lower layers
 * Single-theme style system - apply different themes by overriding one or more CSS variables
 * Build a layout component for handling layout across device sizes & orientations (likely w/ CSS Grid styles)
