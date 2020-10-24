@@ -9,6 +9,7 @@
   * Calling out specific caveats to using the application for the user, e.g. using `<noscript>` tags to inform the user some features may not work [similar to how bootstrap does](https://getbootstrap.com/docs/4.5/getting-started/javascript/#no-special-fallbacks-when-javascript-is-disabled)
   * Take advantage of browser support for accessibility whenever possible.  e.g. using `prefers-reduced-motion` to [disable animations & transitions](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion) when a user enables reduce motion settings within their device's OS settings & preferences
   * Link externally to every resource you use and over document everything you're doing or are aware of regarding accessibility
+  * Experience is engaging for the user.  State transitions are noticeable and it's clear when a user's action has triggered something
 * Conventions - All leading design systems establish a design language that translates between both design & development
   * A box is a box is a box, or is it?
 * They all solve for media content in some form or another.  e.g. responsive imagery, iconography, maintaining aspect ratios, custom video UI, etc
