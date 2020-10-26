@@ -1,7 +1,7 @@
 ## Reference Material
 * [Google Material UI](https://material.io/)
 * [Twitter Bootstrap](https://getbootstrap.com/)
-* Adobe Spectrum
+* [Adobe Spectrum](https://spectrum.adobe.com/)
 
 ## Shared Experiences
 * Accessible - All leading design systems provide accessible experiences to all users
@@ -16,6 +16,7 @@
 
 ## Shared Styles
 * Themeable (within reason)
+* Global -> Scoped -> Specific degrees of definition & usage.  i.e. they start big with very general, global variables and definition like `blue-10` and slowly narrow scope to `brand-primary` and eventually `button-background`
 
 ## Shared Components
 * Linkable headings that copies the direct URL to the clipboard when clicked (or they show clickable icon on hover that copies to clipboard)
@@ -92,7 +93,9 @@
 ```
 
 ## Adobe Spectrum
-* todo
+* Documentation for the system is very prescriptive and clear about how Spectrum should be used
+  * This isn't for the product owners!  It's for people who are getting their hands dirty
+* Lots of content - lost interest in doing research and just want to build some stuff...
 
 ## Ideas to Explore
 * Build a "mask" component for applying shapes to content (see [Transforming Material](https://material.io/design/environment/surfaces.html#properties) section for visual)
@@ -102,3 +105,5 @@
 * Single-theme style system - apply different themes by overriding one or more CSS variables
 * Build a layout component for handling layout across device sizes & orientations (likely w/ CSS Grid styles)
 * Look at web development with a set of fresh eyes - there are so many rich experiences to build just w/ CSS & vanilla html alone (see bootstrap's [treatment of code and use of semantic markup](https://getbootstrap.com/docs/4.5/content/code/) for more inspiration, specifically the examples around `kbd` & `var`)
+* Consider building components that have default props / implementations that format themselves "obviously" to indicate they have not been configured yet
+  * e.g. render an obnoxious pink background for a named slot on a layout that has not been populated with content
